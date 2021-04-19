@@ -1,3 +1,5 @@
+### Week 3 ()
+
 ### Week 2 (3 Apr 2021)
 During this week we talked with each other in the group chat and came up with a group name for our project. We decided to name our group ProSoft where pro stands for professional and soft for software. Each of us opened the github account and the team leader invited us in the project repository that he created. Then we did a google meeting and talked about the project ideas that we gave. Emiljano's idea won and we decided to work with the job finder project, a website that was going to be used for small side works and also permanent jobs. We decided working with PHP, html and CSS for our web page. We left each other some time to do a prototype of the application and share the ideas in the next meeting.
 
