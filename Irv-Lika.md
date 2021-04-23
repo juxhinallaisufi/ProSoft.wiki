@@ -1,3 +1,6 @@
+### **Week 4**
+* I helped complete Software Requirements Specifications.
+
 ### **Week 3**
 * I designed the website and the features that it would have.
 
