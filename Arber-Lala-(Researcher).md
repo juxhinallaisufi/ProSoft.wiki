@@ -16,7 +16,8 @@ We filled the software requirements specifications with the necessary informatio
 
 ## Week 5
 
-We completed some activity diagrams. I added the request new password in case it was forgotten or in case the user wants to change the password. 
+
 
 ## Week 6
 
+We completed some activity diagrams. I added the request new password in case it was forgotten or in case the user wants to change the password. 
