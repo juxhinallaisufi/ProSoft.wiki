@@ -1,4 +1,4 @@
-#** Week 1**
+** #Week 1**
 
 * We decided the roles on our project .
 * We gave our own individual ideas for which project we could possibly build .
@@ -13,6 +13,6 @@ My idea : Job finder . An app where people could request services no matter how 
           by cash and Credit/Debit cards . There is also an option which lets you find jobs just like Linkedin.
 
 
-#** Week 2**
+** #Week 2**
 
 
