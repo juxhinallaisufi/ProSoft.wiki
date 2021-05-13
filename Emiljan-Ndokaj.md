@@ -36,6 +36,28 @@ My idea : I made a sketch and presented it (can be found on the sketch folder - 
 
 Duties : Learn Laravel - The framework 
 
+**Week 4**
 
+* We all took part in completing the software specifications 
+* I wrote the User Interface Requirements 
 
+Duties : Finish learning Laravel
 
+**Week 5**
+
+* We discussed if we would use real debit/credit cards on our project prototype or just some fake cards that we would implement .
+* We decided to add both the payment of cash and also the payment of using credit and debit cards .
+* We discussed about how it would be convenient to have one multipurpose account which would create and accept, jobs and services .
+* We discussed about people which want to access the job section on the homepage would need to upload a cv first .
+* We started sketching on how the page would look like .
+
+Duties : Finish learning Laravel.
+
+**Week 6**
+
+* We gathered up and discussed on how to work on the UML diagrams
+* We helped each-other out and finished some UML diagrams
+* I finished the UML diagram about Requesting Service 
+* We discussed about how our ideas will change and with them the UML diagram will be updated in the future .
+
+Duties : Finish learning Laravel . 
