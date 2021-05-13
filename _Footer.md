@@ -1,0 +1,3 @@
+## Week 2
+
+We decided on the name of the group (ProSoft) and the name of the project (HelpMe). We decided to discuss about possible creating our project. The languages discussed were PHP, HTML, CSS, Flutter and Java. I gave the idea to use flutter but in the end we decided to use a web based application using the Laravel framework because we were not very familiar with smartphone based applications.
