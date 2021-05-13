@@ -1,4 +1,4 @@
-** # Week 1**
+**Week 1**
 
 * We decided the roles on our project .
 * We gave our own individual ideas for which project we could possibly build .
@@ -13,6 +13,21 @@ My idea : Job finder . An app where people could request services no matter how 
           by cash and Credit/Debit cards . There is also an option which lets you find jobs just like Linkedin.
 
 
-** # Week 2**
+**Week 2**
+
+* Talked about all the information that we gathered about our specific ideas .
+* We talked about how our ideas would work .
+* We decided our Team name : "ProSoft" .
+* We created a github repository and I got added .
+* My idea got selected : Job Finder- "Help me !"
+
+Duties : Learn flutter , a programming language which would help us represent our application better on both platforms IOS and Android.
+
+**Week 3**
+
+
+
+
+
 
 
