@@ -30,7 +30,11 @@ Duties : Learn flutter , a programming language which would help us represent ou
 * We took the best ideas and we formed the big plan.
 * We decided to change the programming language and we decided to go with Laravel .
 
+My idea : I made a sketch and presented it (can be found on the sketch folder - github).
+          The most interesting feature was the REQ/COMP - Request completion button which 
+          would solve the problem for both sides which deal with the service .
 
+Duties : Learn Laravel - The framework 
 
 
 
