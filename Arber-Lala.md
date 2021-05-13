@@ -1,0 +1,2 @@
+## Week 1## 
+We decided on each others roles in the project. We gave some business ideas and possible solutions and in the end decided to follow Emiljan's idea which was a Job Finder website. We set aside each person's job where we decided that I will be the researcher. 
