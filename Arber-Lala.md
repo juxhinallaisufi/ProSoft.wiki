@@ -16,4 +16,5 @@ We filled the software requirements specifications with the necessary informatio
 
 ## Week 5
 
+## Week 6
 
