@@ -12,7 +12,7 @@ We decided to use a web based application using the Laravel framework because we
 
 ## Week 4 
 
-The project is starting its first steps towards completion. We filled the software requirements specifications with the necessary information and each of us completed a section of it. 
+We filled the software requirements specifications with the necessary information and each of us completed a section of it. 
 
 ## Week 5
 
