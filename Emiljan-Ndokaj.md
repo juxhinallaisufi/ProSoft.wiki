@@ -22,9 +22,13 @@ My idea : Job finder . An app where people could request services no matter how 
 * My idea got selected : Job Finder- "Help me !"
 
 Duties : Learn flutter , a programming language which would help us represent our application better on both platforms IOS and Android.
+         Create the design for the app and give ideas which features it will have .
 
 **Week 3**
 
+* We presented our ideas for the project and the features that it would implement .
+* We took the best ideas and we formed the big plan.
+* We decided to change the programming language and we decided to go with Laravel .
 
 
 
