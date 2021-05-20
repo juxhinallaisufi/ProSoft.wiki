@@ -1,3 +1,9 @@
+### **Week 7**
+* I helped updating the activity diagrams and further the research on frontend by looking at the different templated on the internet.
+
+### **Week 6**
+* I helped updating the activity diagrams and decided to do research on the frontend.
+
 ### **Week 5**
 * I helped completing activity diagram.
 
@@ -11,5 +17,5 @@
 * I researched similiar projects to look up the features and find a model to learn from it
 
 ###  **Week 1**
-* I gave some ideas and decided to take the editor role
+* I gave some ideas and decided to take the editor role and do the meeting reports.
 
