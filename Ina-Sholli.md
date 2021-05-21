@@ -1,4 +1,12 @@
-### Week 3 ()
+### Week 5 (23 Apr 2021)
+During this week we tried to complete as many software specifications. We discussed about some features of our project like the payment methods that we were going to use, uploading the CV in the profile of the users etc. We continued working with Laravel.
+
+### Week 4 (16 Apr 2021)
+This week we worked with software specifications that we were required to do. We gave some innovative ideas and updated our sketches. Each member started learning Laravel and we did some basic example using it.
+
+
+### Week 3 (9 Apr 2021)
+This week we tried to create the first sketches of the features that the project would have and something about the frontend. Each of us presented they work and we decided to take the best elements out of every work. We also discussed about the programming language that we would use and we decided to start learning Laravel.
 
 ### Week 2 (3 Apr 2021)
 During this week we talked with each other in the group chat and came up with a group name for our project. We decided to name our group ProSoft where pro stands for professional and soft for software. Each of us opened the github account and the team leader invited us in the project repository that he created. Then we did a google meeting and talked about the project ideas that we gave. Emiljano's idea won and we decided to work with the job finder project, a website that was going to be used for small side works and also permanent jobs. We decided working with PHP, html and CSS for our web page. We left each other some time to do a prototype of the application and share the ideas in the next meeting.
