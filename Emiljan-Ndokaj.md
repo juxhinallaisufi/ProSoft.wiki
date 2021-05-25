@@ -1,8 +1,27 @@
+**Week 8**
+
+* Me and Ina decided to work on the database of the system .
+* We worked on the ER diagram and the Relational Schema .
+* During our work we sparked a new idea of making the users have connections and we named them : Buddies .
+* We designed our diagrams with a messaging sections , payment , friend request etc .
+* We collectively worked and gave ideas on the front page of the website which is being handled by Irv and Arber . 
+
+Duties : Work on the database of the system and make diagrams . 
+
+**Week 7**
+
+* We gathered to check the progress on Laravel .
+* We asked for new ideas if someone had to offer .
+* We put the idea of separating our works in groups so we can conserve time .
+* We decided to work on more diagrams.
+
+Duties : Finish learning Laravel . 
+
 **Week 6**
 
-* We gathered up and discussed on how to work on the UML diagrams
-* We helped each-other out and finished some UML diagrams
-* I finished the UML diagram about Requesting Service 
+* We gathered up and discussed on how to work on the UML diagrams .
+* We helped each-other out and finished some UML diagrams .
+* I finished the UML diagram about Requesting Service .
 * We discussed about how our ideas will change and with them the UML diagram will be updated in the future .
 
 Duties : Finish learning Laravel . 
@@ -19,10 +38,10 @@ Duties : Finish learning Laravel.
 
 **Week 4**
 
-* We all took part in completing the software specifications 
-* I wrote the User Interface Requirements 
+* We all took part in completing the software specifications .
+* I wrote the User Interface Requirements  .
 
-Duties : Finish learning Laravel
+Duties : Finish learning Laravel .
 
 **Week 3**
 
@@ -34,7 +53,7 @@ My idea : I made a sketch and presented it (can be found on the sketch folder - 
           The most interesting feature was the REQ/COMP - Request completion button which 
           would solve the problem for both sides which deal with the service .
 
-Duties : Learn Laravel - The framework 
+Duties : Learn Laravel - The framework .
 
 **Week 2**
 
