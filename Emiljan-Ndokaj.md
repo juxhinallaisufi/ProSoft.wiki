@@ -1,28 +1,28 @@
-**Week 1**
+**Week 6**
 
-* We decided the roles on our project .
-* We gave our own individual ideas for which project we could possibly build .
-* We had to think for a name which could represent our group .
-* We opened a Whats app group chat so we could communicate more easily .
+* We gathered up and discussed on how to work on the UML diagrams
+* We helped each-other out and finished some UML diagrams
+* I finished the UML diagram about Requesting Service 
+* We discussed about how our ideas will change and with them the UML diagram will be updated in the future .
 
-Duties: Research about each idea and find which one could be useful to build a project around .
-        Think of an appropriate name for the group.
+Duties : Finish learning Laravel . 
 
-My idea : Job finder . An app where people could request services no matter how absurd. People could request for someone to wash their clothes, 
-          grocery shopping , fixing their car , fixing their phone etc . All of that in exchange of a certain amount of money which can be given 
-          by cash and Credit/Debit cards . There is also an option which lets you find jobs just like Linkedin.
+**Week 5**
 
+* We discussed if we would use real debit/credit cards on our project prototype or just some fake cards that we would implement .
+* We decided to add both the payment of cash and also the payment of using credit and debit cards .
+* We discussed about how it would be convenient to have one multipurpose account which would create and accept, jobs and services .
+* We discussed about people which want to access the job section on the homepage would need to upload a cv first .
+* We started sketching on how the page would look like .
 
-**Week 2**
+Duties : Finish learning Laravel.
 
-* Talked about all the information that we gathered about our specific ideas .
-* We talked about how our ideas would work .
-* We decided our Team name : "ProSoft" .
-* We created a github repository and I got added .
-* My idea got selected : Job Finder- "Help me !"
+**Week 4**
 
-Duties : Learn flutter , a programming language which would help us represent our application better on both platforms IOS and Android.
-         Create the design for the app and give ideas which features it will have .
+* We all took part in completing the software specifications 
+* I wrote the User Interface Requirements 
+
+Duties : Finish learning Laravel
 
 **Week 3**
 
@@ -36,28 +36,27 @@ My idea : I made a sketch and presented it (can be found on the sketch folder - 
 
 Duties : Learn Laravel - The framework 
 
-**Week 4**
+**Week 2**
 
-* We all took part in completing the software specifications 
-* I wrote the User Interface Requirements 
+* Talked about all the information that we gathered about our specific ideas .
+* We talked about how our ideas would work .
+* We decided our Team name : "ProSoft" .
+* We created a github repository and I got added .
+* My idea got selected : Job Finder- "Help me !"
 
-Duties : Finish learning Laravel
+Duties : Learn flutter , a programming language which would help us represent our application better on both platforms IOS and Android.
+         Create the design for the app and give ideas which features it will have .
 
-**Week 5**
+**Week 1**
 
-* We discussed if we would use real debit/credit cards on our project prototype or just some fake cards that we would implement .
-* We decided to add both the payment of cash and also the payment of using credit and debit cards .
-* We discussed about how it would be convenient to have one multipurpose account which would create and accept, jobs and services .
-* We discussed about people which want to access the job section on the homepage would need to upload a cv first .
-* We started sketching on how the page would look like .
+* We decided the roles on our project .
+* We gave our own individual ideas for which project we could possibly build .
+* We had to think for a name which could represent our group .
+* We opened a Whats app group chat so we could communicate more easily .
 
-Duties : Finish learning Laravel.
+Duties: Research about each idea and find which one could be useful to build a project around .
+        Think of an appropriate name for the group.
 
-**Week 6**
-
-* We gathered up and discussed on how to work on the UML diagrams
-* We helped each-other out and finished some UML diagrams
-* I finished the UML diagram about Requesting Service 
-* We discussed about how our ideas will change and with them the UML diagram will be updated in the future .
-
-Duties : Finish learning Laravel . 
+My idea : Job finder . An app where people could request services no matter how absurd. People could request for someone to wash their clothes, 
+          grocery shopping , fixing their car , fixing their phone etc . All of that in exchange of a certain amount of money which can be given 
+          by cash and Credit/Debit cards . There is also an option which lets you find jobs just like Linkedin.
