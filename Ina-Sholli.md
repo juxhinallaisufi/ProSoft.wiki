@@ -1,9 +1,14 @@
+### Week 7 (21 Apr 2021)
+
+
+### Week 6 (14 May 2021)
+In this week's meetings we collectively worked with activity diagrams. We were divided in groups of two where me and Emiljano worked with Apply for service activity diagram. We shared our solutions in the group chat and discussed in some small features that needed to be improved. We continued studying Laravel together in Discord. In the end of the week we took the professor's advice about some changes that needed to be done in activity diagrams and changed them. We still need to complete the software specifications. 
+
 ### Week 5 (23 Apr 2021)
 During this week we tried to complete as many software specifications. We discussed about some features of our project like the payment methods that we were going to use, uploading the CV in the profile of the users etc. We continued working with Laravel.
 
 ### Week 4 (16 Apr 2021)
 This week we worked with software specifications that we were required to do. We gave some innovative ideas and updated our sketches. Each member started learning Laravel and we did some basic example using it.
-
 
 ### Week 3 (9 Apr 2021)
 This week we tried to create the first sketches of the features that the project would have and something about the frontend. Each of us presented they work and we decided to take the best elements out of every work. We also discussed about the programming language that we would use and we decided to start learning Laravel.
