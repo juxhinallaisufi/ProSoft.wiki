@@ -1,5 +1,8 @@
-### Week 7 (21 Apr 2021)
+### Week 8 (27 May 2021)
 
+
+### Week 7 (21 May 2021)
+This week we thought we needed to accelerate our work on the project. In our online meeting we talked about what needed to be improved and that were we missing out on our project. 
 
 ### Week 6 (14 May 2021)
 In this week's meetings we collectively worked with activity diagrams. We were divided in groups of two where me and Emiljano worked with Apply for service activity diagram. We shared our solutions in the group chat and discussed in some small features that needed to be improved. We continued studying Laravel together in Discord. In the end of the week we took the professor's advice about some changes that needed to be done in activity diagrams and changed them. We still need to complete the software specifications. 
