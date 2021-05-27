@@ -9,4 +9,6 @@ This week we discussed about the use cases of our project and what the function 
 # ***WEEK 5***
 We continue learning the Laravel framework. We have also seen different examples for web pages coded with Laravel to give us a general idea of how it works.
 # ***WEEK 6***
-This week the main focus were the activity diagrams. After studying them, I assigned the group to start working on them and also on the use cases. I managed to complete some activity diagrams and a simple use case for our projcet.
+This week the main focus were the activity diagrams. After studying them, I assigned the group to start working on them and also on the use cases. I managed to complete some activity diagrams and a simple use case for our project.
+# ***WEEEK 7***
+This week I continued with the Activity Diagrams as there were some left undone. I also started studying the other types of diagrams to start working on them too.
