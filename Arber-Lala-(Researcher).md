@@ -1,3 +1,6 @@
+## Week 8
+We separated into groups where each groups got certain tasks. I am in a group with Irv Lika and we are in charge of making the front end side of the software. We are using PHP and HTML to design the homepage of the website.  
+
 ## Week 7
 
 We worked on some activity diagrams and we're testing out some Laravel and Bootstrap examples in order to get somewhat familiar with it.
