@@ -1,3 +1,15 @@
+### Week 8
+After collectively agreed to split the group into subgroups for a more efficient work, it was decided that me and Juxhin will be focused more on the software requirements specifications, working with use cases and different types of diagrams. We also decided to stop using Laravel and working with HTML, CSS instead. 
+
+### Week 7
+This week started discussing and giving ideas how we can improve our software. Also, we decided to focus more on use cases, diagrams and start working with the database. We came up with the idea to work in subgroups for a more efficient work. We will spilt the groups in our next meeting.
+
+### Week 6
+We gathered and discussed about use cases and activity diagrams. At the end each of us were assigned a diagram to work on. Mine was to do the activity diagram for Log In. 
+
+### Week 5
+This week we continued working to complete the software requirements specifications. We also discussed about the payment methods our software would have and, in the end, decided to use fake cards that we will implement, but also there will be an option to pay in cash. We continued studying Laravel. 
+
 ### Week 4 
 I helped in completing the Software Requirements Specifications.
 
