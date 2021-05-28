@@ -17,7 +17,7 @@
 * I designed the website and the features that it would have.
 
 ###  **Week 2**
-* I researched similiar projects to look up the features and find a model to learn from it
+* I researched similar projects to look up the features and find a model to learn from it
 
 ###  **Week 1**
 * I gave some ideas and decided to take the editor role and do the meeting reports.
