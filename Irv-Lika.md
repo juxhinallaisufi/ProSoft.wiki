@@ -1,3 +1,6 @@
+### **Week 8**
+* Decided to stop using Laravel and designed and coded homepage, login and register using bootstrap and fontawesome.
+
 ### **Week 7**
 * I helped updating the activity diagrams and further the research on frontend by looking at the different templated on the internet.
 
