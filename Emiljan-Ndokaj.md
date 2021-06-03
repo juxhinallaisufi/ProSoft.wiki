@@ -14,7 +14,8 @@ Duties : Finish the database and help the team on creating the other pages faste
 * We worked on the ER diagram and the Relational Schema .
 * During our work we sparked a new idea of making the users have connections and we named them : Buddies .
 * We designed our diagrams with a messaging sections , payment , friend request etc .
-* We collectively worked and gave ideas on the front page of the website which is being handled by Irv and Arber . 
+* We collectively worked and gave ideas on the front page of the website which is being handled by Irv and Arber .
+* We decided to change our website coding language to : HTML , CSS .
 
 Duties : Work on the database of the system and make diagrams . 
 
