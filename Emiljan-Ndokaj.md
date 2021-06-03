@@ -1,3 +1,13 @@
+**Week 9**
+
+* Me and Ina worked on the database of the system .
+* After some failed attempts we found the problem on our relational schema which later on gave us the code (erdplus.com) .
+* We worked on creating the tables and declaring the correct type of variables on MySQL .
+* We worked on some procedures which should be helpful on the backend side like the payment method and the search method .
+* We got new ideas on how to make the database work better with the side of backend .
+
+Duties : Finish the database and help the team on creating the other pages faster in order to reach the backend part . 
+
 **Week 8**
 
 * Me and Ina decided to work on the database of the system .
