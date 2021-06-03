@@ -1,3 +1,6 @@
+### **Week 9**
+* Decided on the design of the main page and coded parts of it.
+
 ### **Week 8**
 * Decided to stop using Laravel and designed and coded homepage, login and register using bootstrap and fontawesome.
 
