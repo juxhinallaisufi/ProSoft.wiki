@@ -1,5 +1,5 @@
 ### Week 9
-This week we continued our work on state digrams and I finished the state diagram for employee activities. 
+This week Juxhin and I continued our work on state diagrams and I finished the state diagram for employee activities. 
 
 ### Week 8
 After collectively agreed to split the group into subgroups for more efficient work, it was decided that I and Juxhin will be focused more on the software requirements specifications, working with use cases and different types of diagrams. We also decided to stop using Laravel and working with HTML, CSS instead. 
