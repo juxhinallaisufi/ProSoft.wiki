@@ -12,3 +12,5 @@ We continue learning the Laravel framework. We have also seen different examples
 This week the main focus were the activity diagrams. After studying them, I assigned the group to start working on them and also on the use cases. I managed to complete some activity diagrams and a simple use case for our project.
 # ***WEEEK 7***
 This week I continued with the Activity Diagrams as there were some left undone. I also started studying the other types of diagrams to start working on them too.
+# ***WEEK 8***
+During this week, after studying some of the other types of diagrams, I finished the state diagram for the Client and also completed all the activity diagrams along with Evelin.
