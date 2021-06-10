@@ -1,11 +1,14 @@
+### Week 10
+This week I continued to work with diagrams and finished the state diagram, sequence diagram, and component diagram for employee activities. I also did the collaboration and object diagram and completed some of the software requirements specifications.
+
 ### Week 9
-This week Juxhin and I continued our work on state diagrams and I finished the state diagram for employee activities. 
+This week Juxhin and I continued our work on activity diagrams and I finished the state diagram for employee activities. 
 
 ### Week 8
 After collectively agreed to split the group into subgroups for more efficient work, it was decided that I and Juxhin will be focused more on the software requirements specifications, working with use cases and different types of diagrams. We also decided to stop using Laravel and working with HTML, CSS instead. 
 
 ### Week 7
-This week started discussing and giving ideas on how we can improve our software. Also, we decided to focus more on use cases, diagrams and start working with the database. We came up with the idea to work in subgroups for more efficient work. We will spilt the groups in our next meeting.
+This week started discussing and giving ideas on how we can improve our software. Also, we decided to focus more on use cases, diagrams and start working with the database. We came up with the idea to work in subgroups for more efficient work. We will split the groups in our next meeting.
 
 ### Week 6
 We gathered and discussed use cases and activity diagrams. In the end, each of us was assigned a diagram to work on. Mine was to do the activity diagram for login. 
