@@ -1,5 +1,5 @@
 ### Week 9 (4 Jun 2021)
-This week in my subgroup we updated the ERD diagram and started working with sql code. After declaring all the variables in MySQL we worked with some procedures that will make the searching of the users faster. We will add more procedures if needed and some triggers. 
+This week in my subgroup we updated the ERD diagram and started working with sql code. After declaring all the variables in MySQL we worked with some procedures that will do the searching of the users faster. We will add more procedures if needed and some triggers. 
 
 ### Week 8 (27 May 2021)
 This week we were divided in subgroups, where me and Emiljan are going to work with the database of the project, Irvi and Arber are going to work with the frontend part, Juxhin and Evelin are going to finish the diagrams. Me and Emiljan did the ERD and the Relational Schema of the project. We shared it with the other members and discussed about some relations that we added. We gave some innovative ideas where we added the following and follower feature between the users. Till the end of the week we are going to finish the SQL part.
