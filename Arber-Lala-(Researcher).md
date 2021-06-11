@@ -8,7 +8,7 @@ Me and Irv worked on the front end by making a prototype of the home page and di
 
 ## Week 8
 
-We separated into groups where each groups got certain tasks. I am in a group with Irv Lika and we are in charge of making the front end side of the software. We are using Css and HTML to design the homepage by using the bootstrap framework. There are some minor things on the homepage that need to be fixed by the end of week.  
+We separated into groups where each groups got certain tasks. I am in a group with Irv Lika and we are in charge of making the front end side of the software. We are using CSS and HTML to design the homepage by using the bootstrap framework. There are some minor things on the homepage that need to be fixed by the end of week.  
 
 ## Week 7
 
