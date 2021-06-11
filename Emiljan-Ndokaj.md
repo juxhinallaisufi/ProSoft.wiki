@@ -1,3 +1,13 @@
+**Week 10**
+
+* Since the group was behind in coding the front end me and Ina decided to help the team by building one of the missing pages .
+* Ina built the Profile page meanwhile I worked on the front page (welcoming page) .
+* I worked on prototype page so I could see how to do the connection between the database and login/register .
+* We worked everyday on calls with each other while giving ideas on how to improve our page more and more .
+* We corrected some errors in our database but also we added some missing attributes .
+
+Duties : Connect the database with the backend and finish the website .
+
 **Week 9**
 
 * Me and Ina worked on the database of the system .
