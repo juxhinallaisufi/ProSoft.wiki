@@ -1,3 +1,6 @@
+### **Week 10**
+* Created a edit profile page and remodeled the main page (changed the design).
+
 ### **Week 9**
 * Decided on the design of the main page and coded parts of it.
 
