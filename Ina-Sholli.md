@@ -1,3 +1,6 @@
+### Week 10 (11 June 2021)
+During this week I started helping the subgroup that was taking care of the front end of the project, we separated the work with each other, and I had to work with the design of the "Profile page" of the users. We worked with each other in online calls and gave each other ideas about the designing of the pages, shared our opinions on specific elements that the pages would contain, etc.. When working with the designing of the pages, me and Emiljan noticed some missing elements in the database that we had finished before. I edited the ERD, Relational Schema and the MySQL code.
+
 ### Week 9 (4 Jun 2021)
 This week in my subgroup we updated the ERD diagram and started working with sql code. After declaring all the variables in MySQL we worked with some procedures that will do the searching of the users faster. We will add more procedures if needed and some triggers. 
 
