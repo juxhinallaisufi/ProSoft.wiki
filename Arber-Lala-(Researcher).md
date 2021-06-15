@@ -1,3 +1,7 @@
+## Week 11 (Last week)
+
+Me, Emiljan, Ina and Irv finished the code for the website (both front end and backend). We finished the backend for the requests and gave the finishing touches to the design of the website. 
+
 ## Week 10
 
 I started working on designing the front end of the messaging in the application. As of writing the design isn't finished yet but it should be by the end of the week. We changed the design of the home page after creating several prototypes each one of us and came up and then finalized it.
