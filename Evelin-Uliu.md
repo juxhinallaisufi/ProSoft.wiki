@@ -1,3 +1,6 @@
+###Week 11
+On our final week, together with Juxhin, we completed the requirement specification document, and also finished all the diagrams that were left. 
+
 ### Week 10
 This week I continued to work with diagrams and finished the state diagram, sequence diagram, and component diagram for employee activities. I also did the collaboration and object diagram and completed some of the software requirements specifications.
 
