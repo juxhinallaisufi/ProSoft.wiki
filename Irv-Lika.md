@@ -1,3 +1,6 @@
+### **Week 11**
+* Fixed some errors and helped
+
 ### **Week 10**
 * Created a edit profile page and remodeled the main page (changed the design).
 
