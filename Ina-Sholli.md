@@ -1,3 +1,6 @@
+### Week 11 (16 June 2021)
+This was the last week of our project and I finished designing the user profile page. Me and the guys that worked with the frontend, did some finish retouches and remodeled some of the pages. If was an intensive week and we tried to help each other as much as we could. After all we managed to finish the project on time. 
+
 ### Week 10 (11 June 2021)
 During this week I started helping the subgroup that was taking care of the front end of the project, we separated the work with each other, and I had to work with the design of the "Profile page" of the users. We worked with each other in online calls and gave each other ideas about the designing of the pages, shared our opinions on specific elements that the pages would contain, etc.. When working with the designing of the pages, me and Emiljan noticed some missing elements in the database that we had finished before. I edited the ERD, Relational Schema and the MySQL code.
 
